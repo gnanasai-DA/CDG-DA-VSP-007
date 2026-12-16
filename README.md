@@ -9,23 +9,17 @@
 
 ## 👨‍🏫 About the Trainer
 
-**Saketh Reddy Kallepu**  
-Co-Founder, Codegnan | Data Science Mentor
+**Data Analyst Trainer | Codegnan**
 
-A Master in Computational Intelligence from K.L. University, certified as an Azure AI Engineer and a Microsoft Certified Trainer, and formerly a Data Science Consultant for the Andhra Pradesh State Skill Development Corporation (APSSDC), Saketh blends technical expertise with a passion for nurturing the meaning of education through technology.
-
-With 9 years of teaching expertise in Machine Learning, Data Analytics, and Natural Language Processing, he believes in teaching all functionalities to the core. His life's motto is to train students to be Data Scientists rather than Data Engineers. With a vision of building a better society using technological innovation, he joined Codegnan in 2019 to enrich technical education with industrial excellence. His ambition is to make Codegnan the Centre of Excellence for Lead India.
+A Data Analyst Trainer at Codegnan with 3+ years of experience, specializing in helping learners build practical data analysis skills.
 
 ### Certifications
 
-- Microsoft Certified: Azure AI Fundamentals (AI-900)
-- Microsoft Certified: JavaScript Developer
-- Microsoft Certified: MySQL
-- HPE Certifications — Machine Learning and Python
-
-**Organization:** Codegnan IT Solutions, Vijayawada / Hyderabad  
-**LinkedIn:** Saketh Kallepu  
-**Email:** [saketh@codegnan.com](mailto:saketh@codegnan.com)
+- Data Analyst
+- MySQL
+- Power BI
+- Advanced Excel
+- Tableau
 
 ## 📑 Table of Contents
 
